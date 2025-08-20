@@ -6,7 +6,7 @@ function App() {
     <div className="min-h-screen bg-white font-arial">
       {/* Header */}
       <header className="flex items-center justify-between px-6 py-4 border-b border-gray-200">
-        <div className="flex items-center space-x-8">
+        <div className="flex items-center space-x-8 w-full">
           <div className="text-2xl font-normal text-gray-700">
             <span className="text-blue-500">G</span>
             <span className="text-red-500">o</span>
@@ -17,14 +17,14 @@ function App() {
           </div>
           
           {/* Search Bar */}
-          <div className="flex-1 max-w-2xl">
+          <div className="flex-1 mx-8">
             <div className="relative flex items-center bg-white border border-gray-300 rounded-full px-4 py-2 shadow-sm hover:shadow-md transition-shadow">
               <Search className="w-4 h-4 text-gray-400 mr-3" />
               <input 
                 type="text" 
                 value="Who deserves to be the next Google Student Ambassador 2025?"
                 readOnly
-                className="flex-1 text-sm text-gray-800 bg-transparent outline-none"
+                className="flex-1 text-base text-gray-800 bg-transparent outline-none"
               />
               <div className="flex items-center space-x-3 ml-3">
                 <Mic className="w-4 h-4 text-gray-400 cursor-pointer hover:text-gray-600" />
@@ -34,7 +34,7 @@ function App() {
           </div>
         </div>
         
-        <div className="flex items-center space-x-4">
+        <div className="flex items-center space-x-4 flex-shrink-0">
           <MoreVertical className="w-5 h-5 text-gray-600 cursor-pointer" />
           <div className="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center">
             <User className="w-5 h-5 text-white" />
