@@ -50,9 +50,9 @@ function App() {
         <a href="#" className="text-gray-600 text-sm hover:text-gray-800 pb-3">News</a>
         <a href="#" className="text-gray-600 text-sm hover:text-gray-800 pb-3">Shopping</a>
         <a href="#" className="text-gray-600 text-sm hover:text-gray-800 pb-3">More</a>
-        <div className="ml-auto">
-          <a href="#" className="text-gray-600 text-sm hover:text-gray-800">Tools</a>
-        </div>
+        
+          <a href="#" className="text-gray-600 text-sm hover:text-gray-800 pb-3">Tools</a>
+        
       </nav>
 
       <div className="flex px-6 py-4">
@@ -159,7 +159,7 @@ function App() {
                 </li>
                 <li className="flex items-start">
                   <span className="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 mr-2 flex-shrink-0"></span>
-                  Stock Market ML Model
+                  React movie watchlist App
                 </li>
               </ul>
             </div>
